@@ -1,0 +1,53 @@
+// Interface pensée pour être lisible : gros caractères, fort contraste, grandes zones cliquables.
+:root {
+  --ink: #1b1b1b;
+  --ink-soft: #4a4540;
+  --accent: #9b2335;
+  --accent-soft: #f8e9eb;
+  --ok: #2e7d32;
+  --head: #3b2f2a;
+  --panel: #fffdf9;
+  --panel-2: #f4f0e8;
+  --canvas-bg: #e4e0d8;
+  --line: #e0dbd2;
+  --line-strong: #a39b8f;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font: 18px/1.45 system-ui, -apple-system, 'Segoe UI', Roboto, Ubuntu, sans-serif;
+  color: var(--ink);
+  background: var(--panel);
+}
+
+h2, h3 { color: var(--ink); }
+
+input:not([type]), input[type='number'], input[type='text'], select {
+  font: inherit;
+  padding: 6px 10px;
+  border: 2px solid var(--line-strong);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+}
+
+button {
+  font: inherit;
+  font-size: 18px;
+  min-height: 48px;
+  padding: 8px 18px;
+  border: 2px solid var(--line-strong);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+}
+button:hover:not(:disabled) { background: #f6f1ea; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
+button.primary:hover:not(:disabled) { background: #7f1b2a; }
+
+:focus-visible { outline: 4px solid #1565c0; outline-offset: 2px; }
+
+.error { color: #a00018; font-weight: 600; background: #fdecee; padding: 10px 14px; border-radius: 10px; }
